@@ -33,8 +33,8 @@
 
 Summary: Enhanced system logging and kernel message trapping daemon
 Name: rsyslog
-Version: 8.2610.0
-Release: 3%{?dist}
+Version: 8.2612.1
+Release: 1%{?dist}
 # Build-time generated file list for optional liboverride_*.so modules.
 %global liboverride_filelist %{_builddir}/%{name}-%{version}/liboverride.files
 %if 0%{?rhel} == 9
@@ -1100,6 +1100,7 @@ done
 %files gssapi
 %defattr(-,root,root)
 %{_libdir}/rsyslog/lmgssutil.so
+%{_libdir}/rsyslog/lmnsd_gssapi.so
 %{_libdir}/rsyslog/imgssapi.so
 %{_libdir}/rsyslog/omgssapi.so
 
@@ -1222,6 +1223,9 @@ done
 %endif
 
 %changelog
+* Tue Dec 08 2026 Florian Riedl - 8.2612.1-1
+- Release build for 8.2612.1
+
 * Fri Nov 27 2026 Andre Lorbach - 8.2610.0-3
 - Build imhttp only on EPEL 8 and newer. RHEL repositories do not ship
   civetweb-devel, so RHEL 8 and newer disable the module.
