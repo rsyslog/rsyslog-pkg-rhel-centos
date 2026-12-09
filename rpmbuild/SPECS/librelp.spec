@@ -1,8 +1,8 @@
 Summary: The Reliable Event Logging Protocol library
 Name: librelp
-Version: 1.13.0
+Version: 2.0.0
 Release: 1%{?dist}
-License: GPLv3+
+License: Apache-2.0
 Group: System Environment/Libraries
 URL: http://www.rsyslog.com/
 Source0: http://download.rsyslog.com/librelp/%{name}-%{version}.tar.gz
@@ -60,7 +60,8 @@ fi
 
 %files
 %defattr(-,root,root,-)
-%doc AUTHORS COPYING NEWS README doc/*html
+%license COPYING COPYING.ASL20
+%doc AUTHORS NEWS README doc/relp.md
 %{_libdir}/librelp.so.*
 
 %files devel
@@ -70,6 +71,11 @@ fi
 %{_libdir}/pkgconfig/relp.pc
 
 %changelog
+* Wed Dec 09 2026 Rainer Gerhards
+- Release build for librelp 2.0.0
+- License is now Apache-2.0; doc/relp.html was replaced by doc/relp.md
+- 2.0.0 requires OpenSSL >= 1.1.1 and GnuTLS >= 3.6.5 (EL8+ only)
+
 * Tue Aug 18 2026 Florian Riedl
 - Release build for librelp 1.13.0
 
