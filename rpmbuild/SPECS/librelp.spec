@@ -1,6 +1,6 @@
 Summary: The Reliable Event Logging Protocol library
 Name: librelp
-Version: 2.0.0
+Version: 2.0.1
 Release: 1%{?dist}
 License: Apache-2.0
 Group: System Environment/Libraries
@@ -71,6 +71,10 @@ fi
 %{_libdir}/pkgconfig/relp.pc
 
 %changelog
+* Sat Dec 26 2026 Rainer Gerhards
+- Release build for librelp 2.0.1 (fixes CVE-2026-151663, crash in 2.0.0)
+- library file is now librelp.so.0.7.0, soname stays librelp.so.0
+
 * Wed Dec 09 2026 Rainer Gerhards
 - Release build for librelp 2.0.0
 - License is now Apache-2.0; doc/relp.html was replaced by doc/relp.md
